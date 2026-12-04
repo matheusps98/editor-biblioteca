@@ -1,0 +1,409 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "m-poor-but-happy",
+   "kind": "musica",
+   "name": "Poor, But Happy",
+   "cat": "Alegre",
+   "file": "musicas/poor-but-happy.mp3",
+   "size": 5119885,
+   "dur": 128.0,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-blue-skies",
+   "kind": "musica",
+   "name": "Blue Skies",
+   "cat": "Alegre",
+   "file": "musicas/blue-skies.mp3",
+   "size": 7024525,
+   "dur": 175.6,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-letting-go-of-the-past",
+   "kind": "musica",
+   "name": "Letting Go Of The Past",
+   "cat": "Alegre",
+   "file": "musicas/letting-go-of-the-past.mp3",
+   "size": 7184845,
+   "dur": 179.6,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-puppy-love",
+   "kind": "musica",
+   "name": "Puppy Love",
+   "cat": "Alegre",
+   "file": "musicas/puppy-love.mp3",
+   "size": 6000205,
+   "dur": 150.0,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-clouds",
+   "kind": "musica",
+   "name": "Clouds",
+   "cat": "Alegre",
+   "file": "musicas/clouds.mp3",
+   "size": 9188345,
+   "dur": 229.7,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-happy-but-a-little-off",
+   "kind": "musica",
+   "name": "Happy, but a little off",
+   "cat": "Alegre",
+   "file": "musicas/happy-but-a-little-off.mp3",
+   "size": 4693625,
+   "dur": 117.3,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-new-shoes",
+   "kind": "musica",
+   "name": "New Shoes",
+   "cat": "Alegre",
+   "file": "musicas/new-shoes.mp3",
+   "size": 6240205,
+   "dur": 156.0,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-first-snow",
+   "kind": "musica",
+   "name": "First Snow",
+   "cat": "Lo-fi",
+   "file": "musicas/first-snow.mp3",
+   "size": 6965965,
+   "dur": 174.1,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-laundry-on-the-wire",
+   "kind": "musica",
+   "name": "Laundry On The Wire",
+   "cat": "Lo-fi",
+   "file": "musicas/laundry-on-the-wire.mp3",
+   "size": 7200205,
+   "dur": 180.0,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-everything-you-ever-dreamed",
+   "kind": "musica",
+   "name": "Everything You Ever Dreamed",
+   "cat": "Lo-fi",
+   "file": "musicas/everything-you-ever-dreamed.mp3",
+   "size": 8801280,
+   "dur": 220.0,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-keeping-cool",
+   "kind": "musica",
+   "name": "Keeping Cool",
+   "cat": "Lo-fi",
+   "file": "musicas/keeping-cool.mp3",
+   "size": 6126925,
+   "dur": 153.2,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-snow-drift",
+   "kind": "musica",
+   "name": "Snow Drift",
+   "cat": "Lo-fi",
+   "file": "musicas/snow-drift.mp3",
+   "size": 6945805,
+   "dur": 173.6,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-windows-down",
+   "kind": "musica",
+   "name": "Windows Down",
+   "cat": "Lo-fi",
+   "file": "musicas/windows-down.mp3",
+   "size": 6632845,
+   "dur": 165.8,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "m-2-hour-delay",
+   "kind": "musica",
+   "name": "2 Hour Delay",
+   "cat": "Lo-fi",
+   "file": "musicas/2-hour-delay.mp3",
+   "size": 5280205,
+   "dur": 132.0,
+   "author": "Holizna",
+   "license": "CC0"
+  },
+  {
+   "id": "e-clique",
+   "kind": "efeito",
+   "name": "Clique",
+   "cat": "Cliques",
+   "file": "efeitos/clique.ogg",
+   "size": 4876,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-clique-suave",
+   "kind": "efeito",
+   "name": "Clique suave",
+   "cat": "Cliques",
+   "file": "efeitos/clique-suave.ogg",
+   "size": 4371,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-clique-de-mouse",
+   "kind": "efeito",
+   "name": "Clique de mouse",
+   "cat": "Cliques",
+   "file": "efeitos/clique-de-mouse.wav",
+   "size": 10516,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-clique-seco",
+   "kind": "efeito",
+   "name": "Clique seco",
+   "cat": "Cliques",
+   "file": "efeitos/clique-seco.wav",
+   "size": 15240,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-interruptor",
+   "kind": "efeito",
+   "name": "Interruptor",
+   "cat": "Cliques",
+   "file": "efeitos/interruptor.wav",
+   "size": 33968,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-toque-leve",
+   "kind": "efeito",
+   "name": "Toque leve",
+   "cat": "Cliques",
+   "file": "efeitos/toque-leve.wav",
+   "size": 10156,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-confirmacao",
+   "kind": "efeito",
+   "name": "Confirmação",
+   "cat": "Avisos",
+   "file": "efeitos/confirmacao.ogg",
+   "size": 8968,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-sucesso",
+   "kind": "efeito",
+   "name": "Sucesso",
+   "cat": "Avisos",
+   "file": "efeitos/sucesso.ogg",
+   "size": 14169,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-conquista",
+   "kind": "efeito",
+   "name": "Conquista",
+   "cat": "Avisos",
+   "file": "efeitos/conquista.ogg",
+   "size": 12391,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-ding",
+   "kind": "efeito",
+   "name": "Ding",
+   "cat": "Avisos",
+   "file": "efeitos/ding.ogg",
+   "size": 4848,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-erro",
+   "kind": "efeito",
+   "name": "Erro",
+   "cat": "Avisos",
+   "file": "efeitos/erro.ogg",
+   "size": 7373,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-errou",
+   "kind": "efeito",
+   "name": "Errou!",
+   "cat": "Avisos",
+   "file": "efeitos/errou.ogg",
+   "size": 6393,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-subida-whoosh",
+   "kind": "efeito",
+   "name": "Subida (whoosh)",
+   "cat": "Transição",
+   "file": "efeitos/subida-whoosh.ogg",
+   "size": 20900,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-descida-whoosh",
+   "kind": "efeito",
+   "name": "Descida (whoosh)",
+   "cat": "Transição",
+   "file": "efeitos/descida-whoosh.ogg",
+   "size": 19501,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-abrir",
+   "kind": "efeito",
+   "name": "Abrir",
+   "cat": "Transição",
+   "file": "efeitos/abrir.ogg",
+   "size": 9085,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-fechar",
+   "kind": "efeito",
+   "name": "Fechar",
+   "cat": "Transição",
+   "file": "efeitos/fechar.ogg",
+   "size": 9298,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-glitch",
+   "kind": "efeito",
+   "name": "Glitch",
+   "cat": "Transição",
+   "file": "efeitos/glitch.ogg",
+   "size": 5121,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-glitch-curto",
+   "kind": "efeito",
+   "name": "Glitch curto",
+   "cat": "Transição",
+   "file": "efeitos/glitch-curto.ogg",
+   "size": 4915,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-vidro",
+   "kind": "efeito",
+   "name": "Vidro",
+   "cat": "Objetos",
+   "file": "efeitos/vidro.ogg",
+   "size": 6103,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-gota",
+   "kind": "efeito",
+   "name": "Gota",
+   "cat": "Objetos",
+   "file": "efeitos/gota.ogg",
+   "size": 6411,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-virar-pagina",
+   "kind": "efeito",
+   "name": "Virar página",
+   "cat": "Objetos",
+   "file": "efeitos/virar-pagina.ogg",
+   "size": 18248,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-porta-abrindo",
+   "kind": "efeito",
+   "name": "Porta abrindo",
+   "cat": "Objetos",
+   "file": "efeitos/porta-abrindo.ogg",
+   "size": 22848,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-porta-fechando",
+   "kind": "efeito",
+   "name": "Porta fechando",
+   "cat": "Objetos",
+   "file": "efeitos/porta-fechando.ogg",
+   "size": 18564,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-roupa-tecido",
+   "kind": "efeito",
+   "name": "Roupa / tecido",
+   "cat": "Objetos",
+   "file": "efeitos/roupa-tecido.ogg",
+   "size": 16508,
+   "author": "Kenney",
+   "license": "CC0"
+  },
+  {
+   "id": "e-espada-saindo",
+   "kind": "efeito",
+   "name": "Espada saindo",
+   "cat": "Objetos",
+   "file": "efeitos/espada-saindo.ogg",
+   "size": 11134,
+   "author": "Kenney",
+   "license": "CC0"
+  }
+ ]
+}
